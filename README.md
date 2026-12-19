@@ -60,6 +60,14 @@ music player · school · discussion · voting · family system
 - **dublibs — named by Robert (same addendum)**; no repo exists; reading
   of the name uncertain, filed as named.
 
+**OPEN naming question (Robert, Dec 19, 2026: "ganelib and boblibs and
+bobgamelibs idk"):** the library naming is unsettled and stays open
+until Robert rules. Candidates exactly as given: **ganelib** (as
+written), **gamelib**, **boblibs**, **bobgamelibs** — against the
+standing facts above (no "gamelib" repo; bobgamelib exists; dublibs is
+part of the same unsettled naming space). No renames, no new repos on
+this.
+
 ## Included works — complete inventory
 
 Every work this project includes, in its current state. Pinned
