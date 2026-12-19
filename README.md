@@ -60,6 +60,40 @@ music player · school · discussion · voting · family system
 - **dublibs — named by Robert (same addendum)**; no repo exists; reading
   of the name uncertain, filed as named.
 
+## Included works — complete inventory
+
+Every work this project includes, in its current state. Pinned
+references are git submodules under `components/`, pinned at the
+live-verified upstream HEADs at staging time (Dec 19, 2026).
+
+**Pinned references (included as submodules):**
+
+| work | path | upstream | pin |
+|---|---|---|---|
+| bobnet | `components/bobnet` | robertpelloni/bobnet | `444cf579eb6c0ffb49c3b5c818681c89a9e9d69b` |
+| bobtorrent | `components/bobtorrent` | robertpelloni/bobtorrent | `c3aa4c2f651007c2404a4cc9d710031c4240a6d6` |
+| DAO | `components/dao` | robertpelloni/dao | `e57d5f39578e66182285987470a51adbbf2405df` |
+| xrnet | `components/xrnet` | robertpelloni/xrnet | `3fcaf5bc28c10019586175ec5417ca29246f5b68` |
+| bobos | `components/bobos` | robertpelloni/bobos | `a7f1f8466fea37a5fb94127b596df5b6e110cd3e` |
+| blang (named "boblang" in the directive) | `components/blang` | robertpelloni/blang | `c842b76b5212b769d3a0585b51f862cb26ce742d` |
+| Veilid | `components/veilid` | gitlab.com/veilid/veilid | `afc3f13582848d8c01fe56de12ce3088baa949e1` |
+
+**Named components not yet staged (included in the design, no repo yet):**
+
+- **bobmesh** — named by Robert; no repo exists.
+- **bobstore** — named by Robert; no repo exists (the living store is
+  the WooCommerce storefront at robertpelloni.com/store).
+- **gamelib** — named by Robert; no repo by that exact name (the staged
+  game-library category repo is bobgamelib).
+- **dublibs** — named by Robert; no repo exists; name's reading
+  uncertain, filed as named.
+
+**Platform / organization components (included by reference, not pinnable):**
+
+- **reddit** — external platform; discussion surface.
+- **facebook** — external platform; discussion surface + family graph.
+- **bobsgame** — a GitHub org (bobsgame/*), not a single repo.
+
 ## Addendum — crime / ethics layer (Robert, Dec 19, 2026, ~01:08 EST)
 
 Verbatim: "gta crime ethics system drug dealing trade merchant system
