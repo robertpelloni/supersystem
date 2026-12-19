@@ -1,0 +1,21 @@
+[submodule "components/bobnet"]
+	path = components/bobnet
+	url = https://github.com/robertpelloni/bobnet.git
+[submodule "components/bobtorrent"]
+	path = components/bobtorrent
+	url = https://github.com/robertpelloni/bobtorrent.git
+[submodule "components/dao"]
+	path = components/dao
+	url = https://github.com/robertpelloni/dao.git
+[submodule "components/xrnet"]
+	path = components/xrnet
+	url = https://github.com/robertpelloni/xrnet.git
+[submodule "components/bobos"]
+	path = components/bobos
+	url = https://github.com/robertpelloni/bobos.git
+[submodule "components/blang"]
+	path = components/blang
+	url = https://github.com/robertpelloni/blang.git
+[submodule "components/veilid"]
+	path = components/veilid
+	url = https://gitlab.com/veilid/veilid.git
