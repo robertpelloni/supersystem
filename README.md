@@ -68,6 +68,13 @@ standing facts above (no "gamelib" repo; bobgamelib exists; dublibs is
 part of the same unsettled naming space). No renames, no new repos on
 this.
 
+**RESOLVED (Dec 30, 2026):** Robert settled the naming as a split —
+**boblibs** is the general library (repo created Dec 30, 2026; home of
+the authorized S2 contract layer + S3 manifests) and **bobsgamelibs**
+is the game library (the bobgamelib repo renamed the same day; the old
+name redirects). The "gamelib" lines above read as bobsgamelibs from
+this date. dublibs remains as named, unbuilt.
+
 ## Included works — complete inventory
 
 Every work this project includes, in its current state. Pinned
