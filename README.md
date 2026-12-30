@@ -36,7 +36,7 @@ music player · school · discussion · voting · family system
 
 ## Component census (verified Dec 19, 2026)
 
-- **bobmesh — NAMED BY ROBERT, NOT YET STAGED.** No repo exists. The
+- **bobmesh — repo created Dec 20, 2026** (robertpelloni/bobmesh; scope still undefined — Robert's discussion item). *(Census updated Dec 29, 2026; the Dec 19 line read "not yet staged.")* The
   mesh-net module's lead component is the set's first gap.
 - **bobnet — exists** (category repo; pinned under `components/`).
 - **bobtorrent — exists** (active project; pinned under `components/`).
@@ -50,7 +50,7 @@ music player · school · discussion · voting · family system
 - **bobos — exists** (the BDK OS; pinned under `components/`).
 - **boblang — no repo by that name**; read as **blang**, which exists
   (pinned under `components/`).
-- **bobstore — NAMED BY ROBERT, NOT YET STAGED.** No repo exists; the
+- **bobstore — repo created Dec 20, 2026** (robertpelloni/bobstore); **scope defined (tentative) Dec 21, 2026**: an OpenBazaar-like decentralized marketplace spanning overlay networks (Tor, I2P, Freenet, ZeroNet) — transport-agnostic marketplace core with per-network adapters; Robert's "idk" stands over the definition. *(Census updated Dec 29, 2026; the Dec 19 line read "not yet staged.")*; the Dec 19 text continued: the
   living store is the WooCommerce storefront at robertpelloni.com/store.
   The set's second gap.
 - **bobsgame — exists as a GitHub org** (bobsgame/*); not a single repo,
@@ -88,8 +88,8 @@ live-verified upstream HEADs at staging time (Dec 19, 2026).
 
 **Named components not yet staged (included in the design, no repo yet):**
 
-- **bobmesh** — named by Robert; no repo exists.
-- **bobstore** — named by Robert; no repo exists (the living store is
+- **bobmesh** — repo created Dec 20, 2026; scope undefined (see census above, updated Dec 29, 2026).
+- **bobstore** — repo created Dec 20, 2026, scope defined (tentative) Dec 21, 2026 (see census above, updated Dec 29, 2026); not yet a component pin (the living store is
   the WooCommerce storefront at robertpelloni.com/store).
 - **gamelib** — named by Robert; no repo by that exact name (the staged
   game-library category repo is bobgamelib).
@@ -150,7 +150,7 @@ census above. Nothing was created on the naming alone.
 Pinned git submodules under `components/` for the components that exist
 as repos, at their live-verified upstream HEADs at staging time:
 bobnet, bobtorrent, dao, xrnet, bobos, blang, and the Veilid upstream.
-bobmesh and bobstore join this set when they are staged; reddit,
+bobmesh and bobstore have repos (Dec 20, 2026) and join this component set if and when Robert stages them as components; reddit,
 facebook, and bobsgame are referenced by name (platform / org, not
 repos).
 
